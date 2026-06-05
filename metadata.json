@@ -1,0 +1,6 @@
+{
+  "name": "The Modernist Cafe",
+  "description": "An immersive luxury digital experience for The Modernist Cafe, featuring curated specialty menus, interactive reserve-a-table experiences, and personalized flavor profile matching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
